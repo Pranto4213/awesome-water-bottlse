@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Coca-Cola",
+    "volume": "500ml",
+    "color": "Brown",
+    "isFull": true,
+    "image": "https://www.georgiagiftsandmore.com/product/classic_coca_cola_contour_bottle?srsltid=AfmBOop864JNJRbMZyWnPH7agvqpOGzF9ni0uUFDUEFd0lci7Ix29f_n"
+  },
+  {
+    "id": 2,
+    "name": "Pepsi",
+    "volume": "600ml",
+    "color": "Brown",
+    "isFull": false,
+    "image": "https://www.packworld.com/rigid/containers-closures/article/22891249/massive-coke-pet-bottle-lightweighting-project-is-first-in-decades"
+  },
+  {
+    "id": 3,
+    "name": "Sprite",
+    "volume": "500ml",
+    "color": "Clear",
+    "isFull": true,
+    "image": "https://www.fox32chicago.com/news/coke-debuts-first-new-bottle-size-in-a-decade-and-its-made-from-recycled-plastics.amp"
+  },
+  {
+    "id": 4,
+    "name": "Fanta",
+    "volume": "750ml",
+    "color": "Orange",
+    "isFull": true,
+    "image": "https://www.gettyimages.com/photos/fanta-bottle"
+  },
+  {
+    "id": 5,
+    "name": "Mountain Dew",
+    "volume": "500ml",
+    "color": "Green",
+    "isFull": false,
+    "image": "https://www.shutterstock.com/search/mountain-dew-bottle"
+  }
+]
